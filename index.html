@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Image Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="gallery-container">
+    <div class="filter-buttons">
+      <button class="active" data-filter="all">All</button>
+      <button data-filter="nature">Nature</button>
+      <button data-filter="architecture">Architecture</button>
+      <button data-filter="animals">Animals</button>
+    </div>
+
+    <div class="gallery-grid">
+      <div class="gallery-item nature">
+        <img src="https://picsum.photos/id/1018/800/600" alt="Nature Landscape">
+      </div>
+      <div class="gallery-item architecture">
+        <img src="https://picsum.photos/id/1029/800/600" alt="City Building">
+      </div>
+      <div class="gallery-item animals">
+        <img src="https://picsum.photos/id/237/800/600" alt="Puppy">
+      </div>
+      <div class="gallery-item nature">
+        <img src="https://picsum.photos/id/1015/800/600" alt="Mountain River">
+      </div>
+      <div class="gallery-item architecture">
+        <img src="https://picsum.photos/id/1047/800/600" alt="City Skyline">
+      </div>
+      <div class="gallery-item animals">
+        <img src="https://picsum.photos/id/1074/800/600" alt="Lion">
+      </div>
+    </div>
+  </div>
+
+  <div id="lightbox" class="lightbox">
+    <span class="close-btn">&times;</span>
+    <button class="nav-btn prev-btn">&#10094;</button>
+    <img class="lightbox-content" id="lightbox-img" src="" alt="Expanded Image">
+    <button class="nav-btn next-btn">&#10095;</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html> 
